@@ -7,7 +7,7 @@ Es una tecnología que se puede usar para crear representaciones virtuales de se
 
 Entonces… 
 ## ¿Qué es un entorno de virtualización?
-Un entorno es virtualización es un proceso que permite a una computadora compartir sus recursos de hardware con varios entornos separados de forma digital. Cada entorno virtualizado se ejecuta dentro de los recursos asignados, como la memoria, la potencia de procesamiento y el almacenamiento.
+Un entorno de virtualización es un proceso que permite a una computadora compartir sus recursos de hardware con varios entornos separados de forma digital. Cada entorno virtualizado se ejecuta dentro de los recursos asignados, como la memoria, la potencia de procesamiento y el almacenamiento.
 
 ![image](https://github.com/user-attachments/assets/831fe3f6-0ff2-49d4-b381-792e6badb972)
 
